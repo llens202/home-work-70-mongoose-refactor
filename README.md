@@ -208,21 +208,25 @@ MongoDB connected successfully
 Server is running on port 3000
 ```
 
-## Основні маршрути
+### Маршрути товарів
 
-Сервер використовує Express Router для розділення функціональності за окремими файлами.
+Усі маршрути доступні за базовою адресою `http://localhost:3000/products`.
 
-| Маршрут | Призначення |
-|---|---|
-| `GET /` | Повертає текст `Get root route` |
-| `/products` | Операції з товарами |
-| `/users` | Маршрути користувачів |
-| `/articles` | Маршрути статей |
-| `/auth` | Авторизація |
-| `/theme` | Операції, пов'язані з темою |
-| `GET /protected` | Захищений маршрут для авторизованих користувачів |
+| HTTP-метод | Шлях | Призначення |
+|---|---|---|
+| `GET` | `/products` | Отримання списку товарів |
+| `POST` | `/products` | Створення одного товару |
+| `POST` | `/products/bulk` | Масове створення товарів |
+| `GET` | `/products/cursor` | Обробка товарів за допомогою курсора |
+| `GET` | `/products/out-of-stock` | Обробка товарів із нульовою кількістю |
+| `GET` | `/products/stats` | Отримання статистики товарів |
+| `PATCH` | `/products/:name` | Часткове оновлення товару за назвою |
+| `PATCH` | `/products/update-many` | Масове оновлення товарів |
+| `PUT` | `/products/:name` | Повна заміна документа товару за назвою |
+| `DELETE` | `/products/:name` | Видалення одного товару за назвою |
+| `DELETE` | `/products/bulk` | Масове видалення товарів |
 
-Маршрути товарів визначені у `routes/productsRoutes.js`, а їхня логіка реалізована у `controllers/productsController.js`.
+Логіка маршрутів реалізована у `controllers/productsController.js`, а реєстрація маршрутів — у `routes/productsRoutes.js`.
 
 ### Отримання списку товарів
 
@@ -333,4 +337,4 @@ DELETE http://localhost:3000/products/Keyboard
 
 ## Репозиторій
 
-GitHub: <URL_ВАШОГО_GITHUB_РЕПОЗИТОРІЮ>
+GitHub: <https://github.com/llens202/home-work-70-mongoose-refactor>
