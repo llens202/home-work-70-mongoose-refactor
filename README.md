@@ -177,8 +177,8 @@ SESSION_SECRET=<YOUR_SESSION_SECRET>
 ### 1. Клонування репозиторію
 
 ```bash
-git clone <URL_ВАШОГО_GITHUB_РЕПОЗИТОРІЮ>
-cd <НАЗВА_ПАПКИ_ПРОЄКТУ>
+git clone https://github.com/llens202/home-work-70-mongoose-refactor
+cd home-work-70-mongoose-refactor
 ```
 
 Замініть адресу репозиторію та назву папки відповідними значеннями.
