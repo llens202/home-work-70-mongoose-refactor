@@ -1,0 +1,93 @@
+
+/* Загальні стилі сторінок */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f3f6fb;
+    color: #263247;
+    line-height: 1.6;
+}
+
+/* Основний вміст сторінки */
+.container {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* Заголовки */
+h1 {
+    margin: 0 0 28px;
+    color: #244a85;
+    font-size: 32px;
+    line-height: 1.3;
+}
+
+h2 {
+    margin: 0 0 12px;
+    color: #244a85;
+    font-size: 22px;
+}
+
+/* Картки користувачів і статей */
+.card {
+    margin-bottom: 20px;
+    padding: 24px;
+    background-color: #ffffff;
+    border: 1px solid #e0e7f0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(30, 55, 90, 0.06);
+}
+
+.card p {
+    margin: 8px 0;
+    color: #526176;
+    font-size: 16px;
+}
+
+/* Посилання у вигляді кнопок */
+.button {
+    display: inline-block;
+    margin-top: 14px;
+    padding: 10px 16px;
+    background-color: #2457a7;
+    color: #ffffff;
+    border-radius: 7px;
+    text-decoration: none;
+    transition: background-color 0.2s;
+}
+
+.button:hover {
+    background-color: #173d7a;
+}
+
+/* Посилання для повернення */
+.back-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: #2457a7;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* Зручний вигляд на телефоні */
+@media (max-width: 600px) {
+    body {
+        padding: 24px 14px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .card {
+        padding: 18px;
+    }
+}

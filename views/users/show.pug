@@ -1,0 +1,19 @@
+
+doctype html
+html(lang="uk")
+    head
+        meta(charset="UTF-8")
+        meta(name="viewport", content="width=device-width, initial-scale=1.0")
+        title Інформація про користувача
+        link(rel="stylesheet", href="/styles.css")
+        link(rel="icon" href="/favicon.ico")
+    body
+        main.container
+            article.card
+                h1 Інформація про користувача
+
+                h2= user.name
+                p Вік: #{user.age}
+                p ID користувача: #{user.id}
+
+                a.back-link(href="/users") ← Назад до списку користувачів
